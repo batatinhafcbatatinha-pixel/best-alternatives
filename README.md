@@ -7,7 +7,7 @@ Dezembro de 2026. Foco em Windows.
 | VS Code | **[Zed](https://zed.dev)** | [VSRustium (rscode)](https://github.com/rokartur/rscode) |
 | Chrome | **[Brave](https://brave.com)** | [Assemblium](https://github.com/abedelez/assemblium) |
 | Visual Studio (roxo) | **[Rider](https://www.jetbrains.com/rider/)** | Zed + .NET SDK ou MSVC Build Tools |
-| Emulador Android (apps) | **[Emulador do Android Studio](https://developer.android.com/studio)** | [Tinydroid](https://github.com/sgelas/tinydroid) |
+| Emulador Android (apps) | **[Emulador do Android Studio](https://developer.android.com/studio)** | [Tinydroid](https://github.com/zhinea/tinydroid) |
 | Emulador Android (jogos) | **[LDPlayer 9](https://www.ldplayer.net)** | - |
 | Shell do Windows | **Manter o Explorer** + [Everything](https://www.voidtools.com) para busca | [WinRust](https://github.com/HuhDept/WinRust) |
 
